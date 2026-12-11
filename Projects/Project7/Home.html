@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Native Cooking of Utah - Home</title>
+    <link rel="stylesheet" href="mystyles.css">
+    <script src="myscripts.js"></script>
+</head>
+
+<body onload="preloadImages()">
+
+<div id="container">
+
+    <header>
+
+        <a href="Home.html"
+           onmouseover="swapLogo('logo2.jpg');"
+           onmouseout="swapLogo('logo1.jpg');">
+            <img src="Images/logo1.jpg"
+                 alt="Native Cooking of Utah Logo"
+                 id="logoImage"
+                 width="120" height="140">
+        </a>
+
+        <img src="Images/banner.jpg"
+             alt="Native Cooking of Utah Banner"
+             id="banner"
+             width="480" height="140">
+
+        <nav>
+            <a href="Home.html">Home</a>
+            <a href="../Project4/AboutUs.html">About Us</a>
+            <a href="../Project4/Tributes.html">Tributes</a>
+            <a href="#">Survey</a>
+            <a href="#">Favorites</a>
+        </nav>
+
+    </header>
+
+    <section>
+
+        <article>
+
+            <h1>Welcome to Native Cooking of Utah!</h1>
+
+            <p>If you love to cook like we do, you should enjoy
+            looking around this site.</p>
+
+            <p>Take a look at our Recipes and take the opportunity
+            to complete our survey.</p>
+
+            <p>Explore some of Utah's favorite recipes, desserts,
+            and traditional cooking. Whether you are cooking for
+            your family or trying something new, we hope you find
+            something you enjoy.</p>
+
+            <h2>Our Food Gallery</h2>
+
+            <p class="instructions">
+                Hover over the small images to see a larger version.
+            </p>
+
+            <div id="thumbs">
+
+                <img src="Images/thumbnails/image1sm.jpg"
+                     alt="Pasta and Fresh Ingredients"
+                     width="150" height="100"
+                     onmouseover="swapImage(0);">
+
+                <img src="Images/thumbnails/image2sm.jpg"
+                     alt="Grilled Steak"
+                     width="150" height="100"
+                     onmouseover="swapImage(1);">
+
+                <img src="Images/thumbnails/image3sm.jpg"
+                     alt="Raspberry Cake"
+                     width="150" height="100"
+                     onmouseover="swapImage(2);">
+
+                <img src="Images/thumbnails/image4sm.jpg"
+                     alt="Dutch Oven Cooking"
+                     width="150" height="100"
+                     onmouseover="swapImage(3);">
+
+            </div>
+
+            <div id="image">
+
+                <img src="Images/fullsize/image1lg.jpg"
+                     alt="Pasta and Fresh Ingredients"
+                     id="theImage"
+                     width="400" height="267">
+
+                <h3 id="bottomText">Pasta and Fresh Ingredients</h3>
+
+            </div>
+
+            <hr>
+
+            <h2>Customer Tribute</h2>
+
+            <img src="Images/Tributes/RasberryCakeSm.jpg"
+                 alt="Raspberry Cake"
+                 class="imageleft tributeimage">
+
+            <p>I have found the recipes in this collection to be
+            wildly popular with my Utah neighbors and family members.
+            My family especially loves the raspberry cake recipe.</p>
+
+            <p>Janet Waters<br>
+            Salt Lake City, Utah</p>
+
+            <p>more &gt;&gt;</p>
+
+        </article>
+
+    </section>
+
+    <footer>
+
+        <p><a href="mailto:10918967@uvu.edu">
+            Webmaster Email
+        </a></p>
+
+        <p>This web site has been created solely for educational
+        purposes.</p>
+
+    </footer>
+
+</div>
+
+</body>
+</html>
