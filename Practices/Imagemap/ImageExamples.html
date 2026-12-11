@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+
+<title>Image Map Example</title>
+
+<style type="text/css">
+body {
+    background-color: #FFFFCC;
+    font-size: large;
+    color: #000080;
+}
+
+br {
+    clear: both;
+}
+</style>
+
+</head>
+
+<body>
+
+<h2>Image Experimentation</h2>
+
+<p>
+Expression Web allows the web designer to easily add formatting changes to an image.
+Just be careful that you don't accidently overwrite your original image.&nbsp;
+Some of the simple formatting available using the Pictures toolbar are rotating,
+flipping, changing brightness or contrast, adding a transparent color, or
+washing out a color.&nbsp;
+</p>
+
+<br>
+
+<h2>Image Map Example</h2>
+
+<p>
+    <img src="Images/map.gif"
+         alt="Image map with three shapes"
+         id="mapImage"
+         width="275"
+         height="289"
+         usemap="#ImgMap0">
+</p>
+
+<map name="ImgMap0" id="ImgMap0">
+
+    <area shape="circle"
+          coords="92,112,30"
+          href="circle.html"
+          alt="Circle">
+
+    <area shape="rect"
+          coords="150,40,220,110"
+          href="rectangle.html"
+          alt="Rectangle">
+
+    <area shape="poly"
+          coords="173,159,188,190,221,205,191,218,175,250,155,218,127,203,160,191"
+          href="polygon.html"
+          alt="Polygon">
+
+</map>
+
+</body>
+</html>
