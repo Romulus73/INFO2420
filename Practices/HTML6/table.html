@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>HTML Practice 6 - Tables</title>
+
+<style type="text/css">
+
+.center {
+    text-align: center;
+}
+
+.schedule {
+    margin: auto;
+    width: 550px;
+    border: 1px solid black;
+    border-spacing: 5px;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 5px;
+    text-align: center;
+}
+
+.tablecaption {
+    color: #003300;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.courses {
+    background-color: #CCCCCC;
+    width: 25%;
+}
+
+.days {
+    width: 15%;
+}
+
+.dayheading {
+    background-color: #99FF66;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="center">
+
+    <table class="schedule">
+
+        <caption class="tablecaption">My Class Schedule</caption>
+
+        <colgroup class="courses"></colgroup>
+        <colgroup class="days" span="5"></colgroup>
+
+        <tr>
+            <th scope="col">Courses</th>
+            <th scope="col" class="dayheading">Monday</th>
+            <th scope="col" class="dayheading">Tuesday</th>
+            <th scope="col" class="dayheading">Wednesday</th>
+            <th scope="col" class="dayheading">Thursday</th>
+            <th scope="col" class="dayheading">Friday</th>
+        </tr>
+
+        <tr>
+            <th scope="row">INFO 1120</th>
+            <td></td>
+            <td>9-11</td>
+            <td></td>
+            <td>9-11</td>
+            <td rowspan="2"></td>
+        </tr>
+
+        <tr>
+            <th scope="row">MATH 1010</th>
+            <td colspan="4">12-1</td>
+        </tr>
+
+        <tr>
+            <th scope="row">INFO 2420</th>
+            <td colspan="5">Online Available 24/7</td>
+        </tr>
+
+    </table>
+
+</div>
+
+</body>
+</html>
