@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <!-- TemplateBeginEditable name="doctitle" -->
+    <title>Native Cooking of Utah</title>
+    <!-- TemplateEndEditable -->
+
+    <link rel="stylesheet" href="../mystyles.css">
+    <link rel="stylesheet" href="../print.css" media="print">
+
+    <script src="../myscripts.js"></script>
+
+    <!-- TemplateBeginEditable name="head" -->
+    <!-- TemplateEndEditable -->
+
+</head>
+
+<body onload="preloadImages()">
+
+<div id="container">
+
+    <header>
+
+        <a href="../Home.html"
+           onmouseover="swapLogo('logo2.jpg');"
+           onmouseout="swapLogo('logo1.jpg');">
+            <img src="../Images/logo1.jpg"
+                 alt="Native Cooking of Utah Logo"
+                 id="logoImage"
+                 width="120" height="140">
+        </a>
+
+        <img src="../Images/banner.jpg"
+             alt="Native Cooking of Utah Banner"
+             id="banner"
+             width="480" height="140">
+
+        <nav>
+            <a href="../Home.html">Home</a>
+            <a href="../AboutUs.html">About Us</a>
+            <a href="../Tributes.html">Tributes</a>
+            <a href="../Survey.html">Survey</a>
+            <a href="../Links.html">Favorites</a>
+        </nav>
+
+    </header>
+
+    <section>
+
+        <article>
+
+            <!-- TemplateBeginEditable name="PageContent" -->
+
+            <h1>Native Cooking of Utah</h1>
+
+            <p>Page content goes here.</p>
+
+            <!-- TemplateEndEditable -->
+
+        </article>
+
+    </section>
+
+    <footer>
+
+        <p><a href="mailto:10918967@uvu.edu">
+            Webmaster Email
+        </a></p>
+
+        <p>This web site has been created solely for educational
+        purposes.</p>
+
+    </footer>
+
+</div>
+
+</body>
+</html>
